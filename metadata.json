@@ -1,0 +1,5 @@
+{
+  "name": "Invoice & Margin Calculator",
+  "description": "An advanced invoice and margin calculator for tyre and battery businesses. It supports dynamic tyre sizes, admin-managed coupons and RSA plans, and provides detailed calculation previews and print-friendly outputs.",
+  "requestFramePermissions": []
+}

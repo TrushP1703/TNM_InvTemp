@@ -1,0 +1,10 @@
+name = "invoice-pro"
+compatibility_date = "2024-05-01"
+
+# This binding is essential for both local development (wrangler pages dev)
+# and for the deployed Pages Function to access the D1 database.
+# The variable name "DB" must match what's used in the /functions code.
+[[d1_databases]]
+binding = "DB"
+database_name = "invoicepro-db"
+database_id = "" # IMPORTANT: This ID must be filled in after creating the DB via the CLI.
